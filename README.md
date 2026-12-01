@@ -73,6 +73,9 @@
 |---|---|---|---|
 | [Uber-Power-BI-Analytics](https://github.com/theayushgodara/Uber-Power-BI-Analytics) |  | — | 01 Dec 2026 |
 | [berlin-bike-forecast-api](https://github.com/theayushgodara/berlin-bike-forecast-api) |  | Python | 12 Nov 2026 |
+| [Free-code-camp](https://github.com/theayushgodara/Free-code-camp) | data analytics with python | Python | 26 Jul 2026 |
+| [Handwritten-digit-recognition-using-mnist-dataset](https://github.com/theayushgodara/Handwritten-digit-recognition-using-mnist-dataset) |  | Jupyter Notebook | 14 May 2026 |
+| [Face-login](https://github.com/theayushgodara/Face-login) |  | Python | 02 Aug 2025 |
 <!-- RECENT_REPOS:END -->
 
 <sub>⚙️ This table updates itself every 6 hours via GitHub Actions.</sub>
